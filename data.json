@@ -1,0 +1,94 @@
+{
+ "updated": "2026-12-06",
+ "source": "価格.com の最安価格",
+ "notice": "2026年はメモリ（特にDDR5）がとても高い。DDR4で組めるAM4の構成が割安。",
+ "parts": {
+  "r5-5600": {"cat": "CPU", "name": "AMD Ryzen 5 5600 BOX", "spec": "6コア・AM4・クーラー付き", "k": "K0001429754", "price": 18962, "history": [{"d": "2026-12-06", "p": 18962}]},
+  "r7-5700x": {"cat": "CPU", "name": "AMD Ryzen 7 5700X BOX", "spec": "8コア・AM4", "k": "K0001429753", "price": 27620, "history": [{"d": "2026-12-06", "p": 27620}]},
+  "r5-7500f": {"cat": "CPU", "name": "AMD Ryzen 5 7500F BOX", "spec": "6コア・AM5・内蔵GPUなし", "k": "K0001763390", "price": 21800, "history": [{"d": "2026-12-06", "p": 21800}]},
+  "r5-9600x": {"cat": "CPU", "name": "AMD Ryzen 5 9600X BOX", "spec": "6コア・AM5", "k": "K0001630333", "price": 34879, "history": [{"d": "2026-12-06", "p": 34879}]},
+  "r7-9800x3d": {"cat": "CPU", "name": "AMD Ryzen 7 9800X3D BOX", "spec": "8コア・AM5・ゲーム向け3D V-Cache", "k": "K0001661801", "price": 54380, "history": [{"d": "2026-12-06", "p": 54380}]},
+  "r7-7800x3d": {"cat": "CPU", "name": "AMD Ryzen 7 7800X3D BOX", "spec": "8コア・AM5・3D V-Cache", "k": "K0001507444", "price": 53280, "history": [{"d": "2026-12-06", "p": 53280}]},
+  "ak400": {"cat": "CPUクーラー", "name": "DEEPCOOL AK400", "spec": "高さ155mm・TDP 220Wまで・AM4/AM5対応", "k": "K0001434274", "price": 2990, "history": [{"d": "2026-12-06", "p": 2990}]},
+  "kotetsu4": {"cat": "CPUクーラー", "name": "サイズ 虎徹 MARK4", "spec": "120mmファン・AM4/AM5対応", "k": "K0001763484", "price": 2560, "history": [{"d": "2026-12-06", "p": 2560}]},
+  "b550m-a": {"cat": "マザーボード", "name": "ASUS PRIME B550M-A", "spec": "AM4・MicroATX・DDR4", "k": "K0001259414", "price": 6800, "history": [{"d": "2026-12-06", "p": 6800}]},
+  "b550m-pg4": {"cat": "マザーボード", "name": "ASRock B550M Phantom Gaming 4", "spec": "AM4・MicroATX・DDR4", "k": "K0001302554", "price": 6480, "history": [{"d": "2026-12-06", "p": 6480}]},
+  "b850m-cl": {"cat": "マザーボード", "name": "ASRock B850M Challenger WiFi White", "spec": "AM5・MicroATX・DDR5・Wi-Fi付き", "k": "K0001780512", "price": 16790, "history": [{"d": "2026-12-06", "p": 16790}]},
+  "b650-prors": {"cat": "マザーボード", "name": "ASRock B650 Pro RS", "spec": "AM5・ATX・DDR5", "k": "K0001477033", "price": 11801, "history": [{"d": "2026-12-06", "p": 11801}]},
+  "ddr4-16": {"cat": "メモリ", "name": "CFD W4U3200CS-8G", "spec": "DDR4-3200 8GB×2枚（16GB）", "k": "K0001465662", "price": 17900, "history": [{"d": "2026-12-06", "p": 17900}]},
+  "ddr4-32": {"cat": "メモリ", "name": "CFD W4U3200CS-16G", "spec": "DDR4-3200 16GB×2枚（32GB）", "k": "K0001465661", "price": 33980, "history": [{"d": "2026-12-06", "p": 33980}]},
+  "ddr5-16": {"cat": "メモリ", "name": "CFD W5U4800CS-8G", "spec": "DDR5-4800 8GB×2枚（16GB）", "k": "K0001465660", "price": 42400, "history": [{"d": "2026-12-06", "p": 42400}]},
+  "ddr5-32": {"cat": "メモリ", "name": "CFD W5U4800CS-16G", "spec": "DDR5-4800 16GB×2枚（32GB）", "k": "K0001465659", "price": 73500, "history": [{"d": "2026-12-06", "p": 73500}]},
+  "rx7600-asr": {"cat": "グラボ", "name": "ASRock Radeon RX 7600 Challenger 8GB OC", "spec": "8GB・長さ269mm・8ピン×1", "k": "K0001540017", "price": 49800, "history": [{"d": "2026-12-06", "p": 49800}]},
+  "rx7600-asus": {"cat": "グラボ", "name": "ASUS DUAL-RX7600-O8G-EVO", "spec": "8GB", "k": "K0001680201", "price": 51899, "history": [{"d": "2026-12-06", "p": 51899}]},
+  "rx9060xt": {"cat": "グラボ", "name": "ASUS DUAL-RX9060XT-16G", "spec": "16GB・長さ202mm・8ピン×1", "k": "K0001707620", "price": 95000, "history": [{"d": "2026-12-06", "p": 95000}]},
+  "rx9070gre": {"cat": "グラボ", "name": "ASRock Radeon RX 9070 GRE Challenger 12GB", "spec": "12GB・長さ290mm・8ピン×2", "k": "K0001807962", "price": 94980, "history": [{"d": "2026-12-06", "p": 94980}]},
+  "rx9070": {"cat": "グラボ", "name": "ASRock Radeon RX 9070 Challenger 16GB", "spec": "16GB・長さ290mm・8ピン×2", "k": "K0001680011", "price": 125800, "history": [{"d": "2026-12-06", "p": 125800}]},
+  "rx9070xt": {"cat": "グラボ", "name": "ASUS PRIME-RX9070XT-O16G", "spec": "16GB・長さ312mm・8ピン×3", "k": "K0001679962", "price": 145800, "history": [{"d": "2026-12-06", "p": 145800}]},
+  "ssd-m450": {"cat": "SSD", "name": "MSI SPATIUM M450 1TB", "spec": "NVMe PCIe 4.0", "k": "K0001678770", "price": 23980, "history": [{"d": "2026-12-06", "p": 23980}]},
+  "ssd-kioxia": {"cat": "SSD", "name": "キオクシア EXCERIA PLUS G3 1TB", "spec": "NVMe PCIe 4.0", "k": "K0001579414", "price": 29590, "history": [{"d": "2026-12-06", "p": 29590}]},
+  "ssd-sn7100": {"cat": "SSD", "name": "WD_Black SN7100 1TB", "spec": "NVMe PCIe 4.0・高速", "k": "K0001673419", "price": 31480, "history": [{"d": "2026-12-06", "p": 31480}]},
+  "psu-bd650": {"cat": "電源", "name": "玄人志向 KRPW-BD650W/85+", "spec": "650W・80PLUS Bronze・PCIe 8ピン×2", "k": "K0001779540", "price": 4980, "history": [{"d": "2026-12-06", "p": 4980}]},
+  "psu-ga750": {"cat": "電源", "name": "玄人志向 KRPW-GA750W/90+", "spec": "750W・80PLUS Gold・PCIe 8ピン×4", "k": "K0001775851", "price": 8230, "history": [{"d": "2026-12-06", "p": 8230}]},
+  "psu-cm850": {"cat": "電源", "name": "COOLER MASTER ELITE GOLD 850", "spec": "850W・80PLUS Gold・PCIe 8ピン×3", "k": "K0001723011", "price": 9833, "history": [{"d": "2026-12-06", "p": 9833}]},
+  "case-cc310": {"cat": "ケース", "name": "DEEPCOOL CC310", "spec": "MicroATXまで・グラボ280mmまで", "k": "K0001807743", "price": 3980, "history": [{"d": "2026-12-06", "p": 3980}]},
+  "case-forge": {"cat": "ケース", "name": "MSI MAG FORGE 130A AIRFLOW", "spec": "ATXまで・グラボ330mmまで", "k": "K0001693164", "price": 5131, "history": [{"d": "2026-12-06", "p": 5131}]},
+  "win11": {"cat": "OS", "name": "Windows 11 Home 日本語版", "spec": "パッケージ版（USB）", "k": "K0001432816", "price": 13820, "history": [{"d": "2026-12-06", "p": 13820}]}
+ },
+ "builds": [
+  {
+   "id": "fhd",
+   "name": "フルHD入門",
+   "tag": "動画の10万円構成がベース",
+   "purpose": "フルHDで高いフレームレート。スタレやApexなどを快適に。モニターのフルHD 320Hzモードと相性がいい。",
+   "note": "At.Holyネズミ「予算10万円で自作PC」の構成を今の値段に合わせたもの。グラボは長さ269mmで、ケースCC310（280mmまで）に入る。",
+   "slots": [
+    {"slot": "CPU", "pick": "r5-5600", "alts": ["r7-5700x"]},
+    {"slot": "CPUクーラー", "pick": "ak400", "alts": ["kotetsu4"], "why": "付属クーラーより静か"},
+    {"slot": "マザーボード", "pick": "b550m-a", "alts": ["b550m-pg4"]},
+    {"slot": "メモリ", "pick": "ddr4-16", "alts": ["ddr4-32"]},
+    {"slot": "グラボ", "pick": "rx7600-asr", "alts": ["rx7600-asus"]},
+    {"slot": "SSD", "pick": "ssd-m450", "alts": ["ssd-kioxia"]},
+    {"slot": "電源", "pick": "psu-bd650", "alts": ["psu-ga750"]},
+    {"slot": "ケース", "pick": "case-cc310", "alts": ["case-forge"]},
+    {"slot": "OS", "pick": "win11", "alts": []}
+   ]
+  },
+  {
+   "id": "wqhd",
+   "name": "WQHD〜4K（コスパ重視）",
+   "tag": "メモリが安いDDR4のまま性能アップ",
+   "purpose": "WQHDで高画質、4Kは画質を下げて。CPUとマザーボードは入門構成と同じAM4なので、メモリ高騰の影響を受けにくい。",
+   "note": "RX 9070 GREは長さ290mmなので、ケースはMAG FORGE 130A（330mmまで）。RX 9060 XT 16GBもほぼ同じ値段だが、9070 GREのほうが性能が高い。",
+   "slots": [
+    {"slot": "CPU", "pick": "r7-5700x", "alts": ["r5-5600"]},
+    {"slot": "CPUクーラー", "pick": "ak400", "alts": ["kotetsu4"]},
+    {"slot": "マザーボード", "pick": "b550m-a", "alts": ["b550m-pg4"]},
+    {"slot": "メモリ", "pick": "ddr4-32", "alts": ["ddr4-16"]},
+    {"slot": "グラボ", "pick": "rx9070gre", "alts": ["rx9060xt", "rx9070"]},
+    {"slot": "SSD", "pick": "ssd-sn7100", "alts": ["ssd-m450", "ssd-kioxia"]},
+    {"slot": "電源", "pick": "psu-ga750", "alts": ["psu-cm850"]},
+    {"slot": "ケース", "pick": "case-forge", "alts": []},
+    {"slot": "OS", "pick": "win11", "alts": []}
+   ]
+  },
+  {
+   "id": "4k",
+   "name": "4K高画質",
+   "tag": "AM5・DDR5で長く使う",
+   "purpose": "4Kモニターで高画質を狙う構成。CPUは将来も交換しやすいAM5。",
+   "note": "DDR5メモリが32GBで7万円台と高いのが一番のネック。RX 9070 XTは長さ312mmで8ピン×3なので、ケースはMAG FORGE 130A、電源は8ピンが3本あるCOOLER MASTER 850W。",
+   "slots": [
+    {"slot": "CPU", "pick": "r7-9800x3d", "alts": ["r7-7800x3d", "r5-9600x", "r5-7500f"]},
+    {"slot": "CPUクーラー", "pick": "ak400", "alts": ["kotetsu4"]},
+    {"slot": "マザーボード", "pick": "b850m-cl", "alts": ["b650-prors"]},
+    {"slot": "メモリ", "pick": "ddr5-32", "alts": ["ddr5-16"]},
+    {"slot": "グラボ", "pick": "rx9070xt", "alts": ["rx9070"]},
+    {"slot": "SSD", "pick": "ssd-sn7100", "alts": ["ssd-kioxia"]},
+    {"slot": "電源", "pick": "psu-cm850", "alts": []},
+    {"slot": "ケース", "pick": "case-forge", "alts": []},
+    {"slot": "OS", "pick": "win11", "alts": []}
+   ]
+  }
+ ]
+}

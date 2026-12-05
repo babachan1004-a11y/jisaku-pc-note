@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eef2f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1418" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="自作PCノート">
+  <meta name="robots" content="noindex">
+  <title>自作PCノート</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>自作PCノート</h1>
+    <div class="sub" id="updated"></div>
+  </header>
+
+  <nav class="views" role="tablist" aria-label="画面">
+    <button class="view" role="tab" data-v="builds" aria-selected="true">構成</button>
+    <button class="view" role="tab" data-v="parts" aria-selected="false">パーツの値段</button>
+    <button class="view" role="tab" data-v="moves" aria-selected="false">値動き<span class="c" id="cMoves"></span></button>
+  </nav>
+
+  <main id="main"><div class="empty">読み込み中…</div></main>
+
+  <div class="foot">価格は価格.comの最安価格で、毎日の自動チェックで更新されます。購入前に必ずリンク先で最新の価格と在庫を確認してください。パーツの入れ替えはこの端末だけに保存されます。</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
